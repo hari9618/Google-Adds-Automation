@@ -25,8 +25,8 @@
       ],
       "license": "Apache-2.0",
       "pinned": {
-        "sha": "44ca7770519362c8f334875477e1ceb499f8d2dd",
-        "date": "2026-11-17T15:02:48Z"
+        "sha": "70f2665fda9e56b067428222929b9195d8573e01",
+        "date": "2026-12-14T14:34:25Z"
       }
     },
     {
@@ -262,8 +262,8 @@
       "why": "Claude Code itself: agent, skill, hook and permission (ask/allow/deny) changes land in its changelog. The guard hook and the Allow prompts depend on them.",
       "license": "none",
       "pinned": {
-        "sha": "a5e837526c8c37419cc6d9546fa4fa75b38f6118",
-        "date": "2026-11-26T00:30:43Z"
+        "sha": "cc4456619c7e1019f5005a626481190c1b72a85d",
+        "date": "2026-12-14T19:54:54Z"
       }
     },
     {
